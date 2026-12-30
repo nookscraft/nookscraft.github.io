@@ -59,6 +59,10 @@ section { padding: 20px 0; }
 .btn.sub:hover { background: var(--soft); }
 .btn + .btn { margin-top: 10px; }
 
+.btn.shop { padding: 10px 18px; font-size: 1rem; border-radius: 12px; justify-content: center; gap: .8em; }
+.btn.shop .name { display: inline-flex; align-items: center; gap: .45em; font-family: "Josefin Sans", sans-serif; font-weight: 400; font-size: 1.1rem; letter-spacing: .08em; }
+.btn.shop .name svg { width: 22px; height: 22px; margin-top: -3px; }
+
 .works { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; padding: 0; list-style: none; }
 .works button {
   display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in;
@@ -186,5 +190,10 @@ footer.with-sns .sns.yt img { width: 49px; height: 42px; vertical-align: -13px; 
 footer.with-sns .sns.ig { margin-left: 14px; }
 footer.with-sns .sns.ig img { width: 29px; height: 29px; vertical-align: -6.5px; }
 
+.hero .top-sns { margin: 14px 0 0; display: flex; justify-content: center; align-items: center; gap: 8px; }
+.top-sns a { display: block; line-height: 0; }
+.top-sns .ig img { width: 29px; height: 29px; }
+.top-sns .yt img { width: 49px; height: 42px; }
+
 .hero h1.mark { margin: 0; line-height: 0; }
-.hero h1.mark img { display: block; width: 128px; height: auto; margin: 0 auto; }
+.hero h1.mark img { display: block; width: 96px; height: auto; margin: 0 auto; }
